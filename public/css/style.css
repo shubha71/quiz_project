@@ -1,0 +1,14 @@
+:root{--max-width:900px}
+*{box-sizing:border-box;font-family:Inter,Segoe UI,Arial}
+body{display:flex;min-height:100vh;align-items:center;justify-content:center;padding:20px;background:#f4f6fb}
+.container{width:100%;max-width:var(--max-width);background:#fff;padding:28px;border-radius:12px;box-shadow:0 6px 24px rgba(18,22,40,0.08)}
+h1,h2{margin:0 0 12px}
+label{display:block;margin-top:10px}
+input[type=text],input[type=email],input[type=password],textarea{width:100%;padding:10px;border:1px solid #ddd;border-radius:6px}
+button{margin-top:14px;padding:10px 14px;border:0;border-radius:8px;background:#0366d6;color:#fff;cursor:pointer}
+.errors{background:#ffe6e6;padding:10px;border-radius:6px;color:#800}
+.success{background:#e6ffe6;padding:10px;border-radius:6px;color:#080}
+.question-box{padding:12px;border:1px solid #eee;border-radius:8px;background:#fbfdff}
+.controls{margin-top:12px}
+.subject-row{margin:8px 0}
+a { color: #0366d6; text-decoration: none; }
